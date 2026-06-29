@@ -1,0 +1,3 @@
+$(PojectDir)ExtraLib\SDL3VC\SDL3\include
+$(PojectDir)ExtraLib\SDL3VC\SDL3_image\include
+$(PojectDir)ExtraLib\SDL3VC\SDL3_ttf\include

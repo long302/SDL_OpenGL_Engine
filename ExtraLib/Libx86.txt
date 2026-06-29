@@ -1,0 +1,3 @@
+$(ProjectDir)ExtraLib\SDL3VC\SDL3\lib\x86
+$(ProjectDir)ExtraLib\SDL3VC\SDL3_image\lib\x86
+$(ProjectDir)ExtraLib\SDL3VC\SDL3_ttf\lib\x86
